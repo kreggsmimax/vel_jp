@@ -27712,7 +27712,28 @@
       "transliteration": "Yukkuri de ii, susumo u",
       "category": "Confidence",
       "generated_at": "2026-11-29T11:35:02.154749"
+    },
+    {
+      "english": "Tomorrow still holds something good for you.",
+      "japanese": "明日には、きっと良いことがある。",
+      "transliteration": "Ashita ni wa, kitto ii koto ga aru",
+      "category": "Hope",
+      "generated_at": "2026-11-29T18:30:48.558239"
+    },
+    {
+      "english": "Hang in there, hope will show up.",
+      "japanese": "踏ん張って、希望はちゃんと来る。",
+      "transliteration": "Tambaratte, kibou wa chanto kuru",
+      "category": "Hope",
+      "generated_at": "2026-11-29T18:30:48.558264"
+    },
+    {
+      "english": "Even on bad days, keep hoping.",
+      "japanese": "嫌な日でも、希望を捨てない。",
+      "transliteration": "Iya na hi demo, kibou o sutenai",
+      "category": "Hope",
+      "generated_at": "2026-11-29T18:30:48.558265"
     }
   ],
-  "last_updated": "2026-11-29T11:35:02.154751"
+  "last_updated": "2026-11-29T18:30:48.558267"
 }
