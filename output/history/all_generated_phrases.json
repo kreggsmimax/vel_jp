@@ -27691,7 +27691,28 @@
       "transliteration": "Kono seki wa shitei desu ka, soretomo aitemasu ka.",
       "category": "Basic Phrases",
       "generated_at": "2026-11-29T02:45:18.219347"
+    },
+    {
+      "english": "You belong here, trust yourself",
+      "japanese": "ここにいていい、信じて",
+      "transliteration": "Koko ni ite ii, shinjite",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T11:35:02.154735"
+    },
+    {
+      "english": "Calm down, and say it",
+      "japanese": "落ち着いて、言ってみて",
+      "transliteration": "Ochitsuite, itte mite",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T11:35:02.154747"
+    },
+    {
+      "english": "Slow is fine, keep moving",
+      "japanese": "ゆっくりでいい、進もう",
+      "transliteration": "Yukkuri de ii, susumo u",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T11:35:02.154749"
     }
   ],
-  "last_updated": "2026-11-29T02:45:18.219348"
+  "last_updated": "2026-11-29T11:35:02.154751"
 }
