@@ -27670,7 +27670,28 @@
       "transliteration": "Kyou wa betsu ni na kiga suru.",
       "category": "Feelings",
       "generated_at": "2026-11-28T17:57:31.092742"
+    },
+    {
+      "english": "Where is the platform for this train?",
+      "japanese": "この電車のホームはどこですか。",
+      "transliteration": "Kono densha no hoomu wa doko desu ka.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-29T02:45:18.219332"
+    },
+    {
+      "english": "How much is a one-way ticket?",
+      "japanese": "片道の料金はいくらですか。",
+      "transliteration": "Kata-michi no ryokin wa ikura desu ka.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-29T02:45:18.219344"
+    },
+    {
+      "english": "Is this seat reserved or free?",
+      "japanese": "この席は指定ですか、それとも空いてますか。",
+      "transliteration": "Kono seki wa shitei desu ka, soretomo aitemasu ka.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-29T02:45:18.219347"
     }
   ],
-  "last_updated": "2026-11-28T17:57:31.092743"
+  "last_updated": "2026-11-29T02:45:18.219348"
 }
