@@ -27796,7 +27796,28 @@
       "transliteration": "Anata no koe de, ochitsuku.",
       "category": "Love",
       "generated_at": "2026-11-30T23:07:36.703940"
+    },
+    {
+      "english": "I open the curtains, let in light.",
+      "japanese": "カーテンを開けて、光を入れる。",
+      "transliteration": "Kaaten o akete, hikari o ireru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T10:20:30.816654"
+    },
+    {
+      "english": "I take a shower, warm and relaxing.",
+      "japanese": "シャワーを浴びて、ほっとする。",
+      "transliteration": "Shawa o abite, hotto suru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T10:20:30.816667"
+    },
+    {
+      "english": "I get my breakfast ready right now.",
+      "japanese": "朝ごはんを今、用意する。",
+      "transliteration": "Asa gohan o ima, youi suru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T10:20:30.816671"
     }
   ],
-  "last_updated": "2026-11-30T23:07:36.703941"
+  "last_updated": "2026-12-01T10:20:30.816672"
 }
