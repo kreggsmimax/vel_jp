@@ -27838,7 +27838,28 @@
       "transliteration": "Chiisana ippo wa tsumoru yo, isoganai de.",
       "category": "Growth",
       "generated_at": "2026-12-01T20:31:08.105437"
+    },
+    {
+      "english": "Where is my favorite T-shirt?",
+      "japanese": "私の好きなＴシャツはどこ？",
+      "transliteration": "Watashi no suki na T-shatsu wa doko?",
+      "category": "Clothes",
+      "generated_at": "2026-12-02T07:34:24.471036"
+    },
+    {
+      "english": "I can't find my belt anywhere.",
+      "japanese": "ベルトがどこにも見つからない。",
+      "transliteration": "Beruto ga doko ni mo mitsukaranai.",
+      "category": "Clothes",
+      "generated_at": "2026-12-02T07:34:24.471055"
+    },
+    {
+      "english": "These socks match my shoes.",
+      "japanese": "この靴下、靴と合うよ。",
+      "transliteration": "Kono kutsushita, kutsu to au yo.",
+      "category": "Clothes",
+      "generated_at": "2026-12-02T07:34:24.471058"
     }
   ],
-  "last_updated": "2026-12-01T20:31:08.105440"
+  "last_updated": "2026-12-02T07:34:24.471062"
 }
