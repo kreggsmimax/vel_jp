@@ -27859,7 +27859,28 @@
       "transliteration": "Kono kutsushita, kutsu to au yo.",
       "category": "Clothes",
       "generated_at": "2026-12-02T07:34:24.471058"
+    },
+    {
+      "english": "I want miso soup, please.",
+      "japanese": "味噌汁をください。",
+      "transliteration": "Misoshiru o kudasai.",
+      "category": "Food",
+      "generated_at": "2026-12-02T17:09:34.624964"
+    },
+    {
+      "english": "Could I get a side salad?",
+      "japanese": "サラダの付け合わせはありますか。",
+      "transliteration": "Sarada no tsukekawase wa arimasu ka.",
+      "category": "Food",
+      "generated_at": "2026-12-02T17:09:34.624980"
+    },
+    {
+      "english": "Is this sauce spicy?",
+      "japanese": "このソースは辛いですか。",
+      "transliteration": "Kono soosu wa karai desu ka.",
+      "category": "Food",
+      "generated_at": "2026-12-02T17:09:34.624981"
     }
   ],
-  "last_updated": "2026-12-02T07:34:24.471062"
+  "last_updated": "2026-12-02T17:09:34.624982"
 }
