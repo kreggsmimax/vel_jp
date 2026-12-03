@@ -27901,7 +27901,28 @@
       "transliteration": "Kaigi wa shichiji ni hajimarimasu.",
       "category": "Time",
       "generated_at": "2026-12-03T02:45:21.335611"
+    },
+    {
+      "english": "Excuse me, where can I sit?",
+      "japanese": "すみません、どこに座れますか。",
+      "transliteration": "Sumimasen, doko ni suwaremasu ka.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-03T12:17:50.779172"
+    },
+    {
+      "english": "I have a reservation for two.",
+      "japanese": "二人の予約があります。",
+      "transliteration": "Futari no yoyaku ga arimasu.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-03T12:17:50.779189"
+    },
+    {
+      "english": "Can I pay by phone?",
+      "japanese": "スマホ決済はできますか。",
+      "transliteration": "Sumaho kessai wa dekimasu ka.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-03T12:17:50.779192"
     }
   ],
-  "last_updated": "2026-12-03T02:45:21.335612"
+  "last_updated": "2026-12-03T12:17:50.779194"
 }
