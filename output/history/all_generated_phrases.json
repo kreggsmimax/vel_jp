@@ -27880,7 +27880,28 @@
       "transliteration": "Kono soosu wa karai desu ka.",
       "category": "Food",
       "generated_at": "2026-12-02T17:09:34.624981"
+    },
+    {
+      "english": "What time is it now?",
+      "japanese": "いま、何時ですか。",
+      "transliteration": "Ima, nanji desu ka.",
+      "category": "Time",
+      "generated_at": "2026-12-03T02:45:21.335595"
+    },
+    {
+      "english": "I have an appointment at 3.",
+      "japanese": "3時に予約があります。",
+      "transliteration": "Sanji ni yoyaku ga arimasu.",
+      "category": "Time",
+      "generated_at": "2026-12-03T02:45:21.335609"
+    },
+    {
+      "english": "The meeting starts at seven.",
+      "japanese": "会議は7時に始まります。",
+      "transliteration": "Kaigi wa shichiji ni hajimarimasu.",
+      "category": "Time",
+      "generated_at": "2026-12-03T02:45:21.335611"
     }
   ],
-  "last_updated": "2026-12-02T17:09:34.624982"
+  "last_updated": "2026-12-03T02:45:21.335612"
 }
