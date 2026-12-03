@@ -27922,7 +27922,28 @@
       "transliteration": "Sumaho kessai wa dekimasu ka.",
       "category": "Common Expressions",
       "generated_at": "2026-12-03T12:17:50.779192"
+    },
+    {
+      "english": "I have two cups left, sorry.",
+      "japanese": "カップが二つしか残ってないよ、ごめんね。",
+      "transliteration": "Kappu ga futatsu shika nokottenai yo, gomen ne.",
+      "category": "Numbers",
+      "generated_at": "2026-12-03T21:18:21.858322"
+    },
+    {
+      "english": "Can you count to five with me?",
+      "japanese": "一緒に五まで数えてくれる？",
+      "transliteration": "Issho ni itsu made kazoete kureru?",
+      "category": "Numbers",
+      "generated_at": "2026-12-03T21:18:21.858337"
+    },
+    {
+      "english": "It's six minutes past ten.",
+      "japanese": "十時六分だよ。",
+      "transliteration": "Juuji roppun dayo.",
+      "category": "Numbers",
+      "generated_at": "2026-12-03T21:18:21.858339"
     }
   ],
-  "last_updated": "2026-12-03T12:17:50.779194"
+  "last_updated": "2026-12-03T21:18:21.858341"
 }
