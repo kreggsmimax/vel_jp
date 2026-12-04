@@ -27985,7 +27985,28 @@
       "transliteration": "Kyou wa basuke no shuuto ga zenzen hairanai.",
       "category": "Sports",
       "generated_at": "2026-12-04T10:53:42.006545"
+    },
+    {
+      "english": "Hold steady, the answer appears soon.",
+      "japanese": "落ち着いて、答えはすぐ来る。",
+      "transliteration": "Ochitsuite, kotae wa sugu kuru.",
+      "category": "Patience",
+      "generated_at": "2026-12-04T18:43:24.075974"
+    },
+    {
+      "english": "Give it time, then try again.",
+      "japanese": "時間をください。もう一度やってみて。",
+      "transliteration": "Jikan o kudasai. Mou ichido yattemite.",
+      "category": "Patience",
+      "generated_at": "2026-12-04T18:43:24.075989"
+    },
+    {
+      "english": "Wait a bit, it will settle.",
+      "japanese": "少し待って、落ち着くよ。",
+      "transliteration": "Sukoshi matte, ochitsuku yo.",
+      "category": "Patience",
+      "generated_at": "2026-12-04T18:43:24.075991"
     }
   ],
-  "last_updated": "2026-12-04T10:53:42.006547"
+  "last_updated": "2026-12-04T18:43:24.075993"
 }
