@@ -27964,7 +27964,28 @@
       "transliteration": "Jibun ni yakusoku shite, chanto mamorou.",
       "category": "Self Improvement",
       "generated_at": "2026-12-04T03:57:47.136701"
+    },
+    {
+      "english": "I’m watching soccer highlights right now.",
+      "japanese": "今サッカーのハイライトを見てるよ。",
+      "transliteration": "Ima sakkaa no hairaito o miteru yo.",
+      "category": "Sports",
+      "generated_at": "2026-12-04T10:53:42.006530"
+    },
+    {
+      "english": "Can you pass me the ball, please?",
+      "japanese": "ボールをちょっと渡してくれる？",
+      "transliteration": "Booru o chotto watashite kureru?",
+      "category": "Sports",
+      "generated_at": "2026-12-04T10:53:42.006543"
+    },
+    {
+      "english": "My basketball shot feels way off today.",
+      "japanese": "今日はバスケのシュートが全然入らない。",
+      "transliteration": "Kyou wa basuke no shuuto ga zenzen hairanai.",
+      "category": "Sports",
+      "generated_at": "2026-12-04T10:53:42.006545"
     }
   ],
-  "last_updated": "2026-12-04T03:57:47.136702"
+  "last_updated": "2026-12-04T10:53:42.006547"
 }
