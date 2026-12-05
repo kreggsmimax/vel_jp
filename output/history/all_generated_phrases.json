@@ -28006,7 +28006,28 @@
       "transliteration": "Sukoshi matte, ochitsuku yo.",
       "category": "Patience",
       "generated_at": "2026-12-04T18:43:24.075991"
+    },
+    {
+      "english": "Let’s take our shoes off first, please.",
+      "japanese": "まず靴を脱いでください。",
+      "transliteration": "Mazu kutsu o nuide kudasai.",
+      "category": "Culture",
+      "generated_at": "2026-12-05T03:14:38.860860"
+    },
+    {
+      "english": "Could we eat here, is it okay?",
+      "japanese": "ここで食べてもいいですか。",
+      "transliteration": "Koko de tabete mo ii desu ka.",
+      "category": "Culture",
+      "generated_at": "2026-12-05T03:14:38.860878"
+    },
+    {
+      "english": "Sorry, I’m late. Thanks for waiting.",
+      "japanese": "遅れてごめんなさい。待ってくれてありがとう。",
+      "transliteration": "Okurete gomen nasai. Matte kurete arigatou.",
+      "category": "Culture",
+      "generated_at": "2026-12-05T03:14:38.860879"
     }
   ],
-  "last_updated": "2026-12-04T18:43:24.075993"
+  "last_updated": "2026-12-05T03:14:38.860881"
 }
