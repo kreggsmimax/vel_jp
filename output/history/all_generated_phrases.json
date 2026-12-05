@@ -28027,7 +28027,28 @@
       "transliteration": "Okurete gomen nasai. Matte kurete arigatou.",
       "category": "Culture",
       "generated_at": "2026-12-05T03:14:38.860879"
+    },
+    {
+      "english": "Go straight ahead, then turn left.",
+      "japanese": "まっすぐ進んで、左に曲がってください。",
+      "transliteration": "Massugu susunde, hidari ni magatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-05T11:32:24.293108"
+    },
+    {
+      "english": "At the corner, turn right.",
+      "japanese": "角を右に曲がってください。",
+      "transliteration": "Kado o migi ni magatte kudasai.",
+      "category": "Directions",
+      "generated_at": "2026-12-05T11:32:24.293124"
+    },
+    {
+      "english": "Please take the first street on the left.",
+      "japanese": "左の一つ目の通りをお願いします。",
+      "transliteration": "Hidari no hitotsume no toori o onegai shimasu.",
+      "category": "Directions",
+      "generated_at": "2026-12-05T11:32:24.293126"
     }
   ],
-  "last_updated": "2026-12-05T03:14:38.860881"
+  "last_updated": "2026-12-05T11:32:24.293127"
 }
