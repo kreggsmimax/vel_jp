@@ -28048,7 +28048,28 @@
       "transliteration": "Hidari no hitotsume no toori o onegai shimasu.",
       "category": "Directions",
       "generated_at": "2026-12-05T11:32:24.293126"
+    },
+    {
+      "english": "Oh, the dog is wagging its tail,",
+      "japanese": "あ、犬がしっぽを振ってる。",
+      "transliteration": "A, inu ga shippo o futteru.",
+      "category": "Animals",
+      "generated_at": "2026-12-05T18:38:19.974117"
+    },
+    {
+      "english": "That cat just jumped onto the sofa,",
+      "japanese": "その猫、ソファに今飛び乗った。",
+      "transliteration": "Sono neko, sofa ni ima tobiondatta.",
+      "category": "Animals",
+      "generated_at": "2026-12-05T18:38:19.974131"
+    },
+    {
+      "english": "Listen, the owl is calling at night,",
+      "japanese": "聞いて、フクロウが夜に鳴いてる。",
+      "transliteration": "Kiite, fukuro u ga yoru ni naiteru.",
+      "category": "Animals",
+      "generated_at": "2026-12-05T18:38:19.974132"
     }
   ],
-  "last_updated": "2026-12-05T11:32:24.293127"
+  "last_updated": "2026-12-05T18:38:19.974134"
 }
