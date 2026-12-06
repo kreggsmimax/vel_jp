@@ -28111,7 +28111,28 @@
       "transliteration": "Ame no nioi ga daisuki da yo.",
       "category": "Nature",
       "generated_at": "2026-12-06T11:28:20.748784"
+    },
+    {
+      "english": "Inhale slowly, feel your shoulders drop.",
+      "japanese": "ゆっくり吸って、肩をおろそう。",
+      "transliteration": "Yukkuri sutte, kata o orosou.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T18:31:32.506354"
+    },
+    {
+      "english": "Exhale, and soften your jaw.",
+      "japanese": "はいて、あごの力をぬいて。",
+      "transliteration": "Haite, ago no chikara o nuite.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T18:31:32.506366"
+    },
+    {
+      "english": "Relax your eyes, let them rest.",
+      "japanese": "まぶたをゆるめて、目を休ませて。",
+      "transliteration": "Mabuta o yurumete, me o yasumasete.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-06T18:31:32.506368"
     }
   ],
-  "last_updated": "2026-12-06T11:28:20.748786"
+  "last_updated": "2026-12-06T18:31:32.506370"
 }
