@@ -28090,7 +28090,28 @@
       "transliteration": "Koohii nonde, hanasou.",
       "category": "Friendship",
       "generated_at": "2026-12-06T02:54:05.149179"
+    },
+    {
+      "english": "The sky is getting cloudy today,",
+      "japanese": "きょう、空が曇ってきたね。",
+      "transliteration": "Kyo, sora ga kumotte kita ne.",
+      "category": "Nature",
+      "generated_at": "2026-12-06T11:28:20.748768"
+    },
+    {
+      "english": "A cool breeze feels so nice,",
+      "japanese": "涼しい風が気持ちいいね。",
+      "transliteration": "Suzushii kaze ga kimochi ii ne.",
+      "category": "Nature",
+      "generated_at": "2026-12-06T11:28:20.748782"
+    },
+    {
+      "english": "I love the smell of rain,",
+      "japanese": "雨のにおいが大好きだよ。",
+      "transliteration": "Ame no nioi ga daisuki da yo.",
+      "category": "Nature",
+      "generated_at": "2026-12-06T11:28:20.748784"
     }
   ],
-  "last_updated": "2026-12-06T02:54:05.149181"
+  "last_updated": "2026-12-06T11:28:20.748786"
 }
