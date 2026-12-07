@@ -28132,7 +28132,28 @@
       "transliteration": "Mabuta o yurumete, me o yasumasete.",
       "category": "Mindfulness",
       "generated_at": "2026-12-06T18:31:32.506368"
+    },
+    {
+      "english": "Here, take your time, no worries.",
+      "japanese": "大丈夫だよ、ゆっくりでいいよ。",
+      "transliteration": "Daijoubu da yo, yukkuri de ii yo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T02:57:58.813763"
+    },
+    {
+      "english": "Thank you, that helped more than you know.",
+      "japanese": "ありがとう、助かったよ。",
+      "transliteration": "Arigatou, tasukatta yo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T02:57:58.813778"
+    },
+    {
+      "english": "It’s okay, mistakes happen to everyone.",
+      "japanese": "大丈夫、みんな失敗するよ。",
+      "transliteration": "Daijoubu, minna shippai suru yo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T02:57:58.813780"
     }
   ],
-  "last_updated": "2026-12-06T18:31:32.506370"
+  "last_updated": "2026-12-07T02:57:58.813782"
 }
