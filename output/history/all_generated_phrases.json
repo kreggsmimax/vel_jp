@@ -28153,7 +28153,28 @@
       "transliteration": "Daijoubu, minna shippai suru yo.",
       "category": "Kindness",
       "generated_at": "2026-12-07T02:57:58.813780"
+    },
+    {
+      "english": "This size is perfect for me.",
+      "japanese": "このサイズ、ちょうどいいです。",
+      "transliteration": "Kono saizu, chodo ii desu.",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T12:46:19.789034"
+    },
+    {
+      "english": "Could you show me something similar?",
+      "japanese": "似たものを見せてもらえますか。",
+      "transliteration": "Nita mono o misete moraemasu ka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T12:46:19.789048"
+    },
+    {
+      "english": "Do you have it in black?",
+      "japanese": "黒はありますか。",
+      "transliteration": "Kuro wa arimasu ka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T12:46:19.789050"
     }
   ],
-  "last_updated": "2026-12-07T02:57:58.813782"
+  "last_updated": "2026-12-07T12:46:19.789052"
 }
