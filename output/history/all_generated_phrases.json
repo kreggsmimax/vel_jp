@@ -28174,7 +28174,28 @@
       "transliteration": "Kuro wa arimasu ka?",
       "category": "Shopping",
       "generated_at": "2026-12-07T12:46:19.789050"
+    },
+    {
+      "english": "Have a restful vacation, take it easy.",
+      "japanese": "ゆっくり休んでね、無理しないで。",
+      "transliteration": "Yukkuri yasunde ne, muri shinaide.",
+      "category": "Holidays",
+      "generated_at": "2026-12-07T23:34:45.107358"
+    },
+    {
+      "english": "Wishing you cozy days with family.",
+      "japanese": "ご家族と、ほっこり過ごしてね。",
+      "transliteration": "Gokazoku to, hokko ri sugoshite ne.",
+      "category": "Holidays",
+      "generated_at": "2026-12-07T23:34:45.107371"
+    },
+    {
+      "english": "Hope your holiday season is bright.",
+      "japanese": "楽しい季節になりますように。",
+      "transliteration": "Tanoshii kisetsu ni narimasu you ni.",
+      "category": "Holidays",
+      "generated_at": "2026-12-07T23:34:45.107372"
     }
   ],
-  "last_updated": "2026-12-07T12:46:19.789052"
+  "last_updated": "2026-12-07T23:34:45.107375"
 }
