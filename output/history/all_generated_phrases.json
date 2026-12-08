@@ -28237,7 +28237,28 @@
       "transliteration": "Tasukete to itte ii yo.",
       "category": "Courage",
       "generated_at": "2026-12-08T13:59:09.982318"
+    },
+    {
+      "english": "I’ll start work at nine.",
+      "japanese": "9時に仕事を始めます。",
+      "transliteration": "Ku ji ni shigoto o hajimemasu.",
+      "category": "Work",
+      "generated_at": "2026-12-08T21:45:28.196552"
+    },
+    {
+      "english": "Let’s check today’s schedule.",
+      "japanese": "今日の予定を確認しましょう。",
+      "transliteration": "Kyou no yotei o kakunin shimashou.",
+      "category": "Work",
+      "generated_at": "2026-12-08T21:45:28.196568"
+    },
+    {
+      "english": "I need to finish this task.",
+      "japanese": "この仕事を終わらせたいです。",
+      "transliteration": "Kono shigoto o owarasetai desu.",
+      "category": "Work",
+      "generated_at": "2026-12-08T21:45:28.196570"
     }
   ],
-  "last_updated": "2026-12-08T13:59:09.982320"
+  "last_updated": "2026-12-08T21:45:28.196572"
 }
