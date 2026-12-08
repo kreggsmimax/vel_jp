@@ -28216,7 +28216,28 @@
       "transliteration": "Kyou hayaku tasukete kurete arigatou.",
       "category": "Gratitude",
       "generated_at": "2026-12-08T07:22:40.084835"
+    },
+    {
+      "english": "It’s fine to be nervous, go ahead.",
+      "japanese": "緊張しても、進もう。",
+      "transliteration": "Kinchou shite mo, susumou.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T13:59:09.982301"
+    },
+    {
+      "english": "Speak up, and let it be.",
+      "japanese": "言いたいことを言おう。",
+      "transliteration": "Iitai koto o iou.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T13:59:09.982317"
+    },
+    {
+      "english": "Ask for help, you’re not alone.",
+      "japanese": "助けてと言っていいよ。",
+      "transliteration": "Tasukete to itte ii yo.",
+      "category": "Courage",
+      "generated_at": "2026-12-08T13:59:09.982318"
     }
   ],
-  "last_updated": "2026-12-08T07:22:40.084837"
+  "last_updated": "2026-12-08T13:59:09.982320"
 }
