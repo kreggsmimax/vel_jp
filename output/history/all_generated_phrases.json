@@ -28195,7 +28195,28 @@
       "transliteration": "Tanoshii kisetsu ni narimasu you ni.",
       "category": "Holidays",
       "generated_at": "2026-12-07T23:34:45.107372"
+    },
+    {
+      "english": "Thank you for listening to me.",
+      "japanese": "話を聞いてくれてありがとう。",
+      "transliteration": "Hanashi o kiite kurete arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T07:22:40.084821"
+    },
+    {
+      "english": "I appreciate your patience with me.",
+      "japanese": "私に付き合ってくれてありがとう。",
+      "transliteration": "Watashi ni tsukiatte kurete arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T07:22:40.084833"
+    },
+    {
+      "english": "Thanks for the quick help today.",
+      "japanese": "今日、早く助けてくれてありがとう。",
+      "transliteration": "Kyou hayaku tasukete kurete arigatou.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T07:22:40.084835"
     }
   ],
-  "last_updated": "2026-12-07T23:34:45.107375"
+  "last_updated": "2026-12-08T07:22:40.084837"
 }
