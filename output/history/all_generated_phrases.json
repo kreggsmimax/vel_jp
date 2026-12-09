@@ -28279,7 +28279,28 @@
       "transliteration": "Shitto shita kedo, ochitsuita.",
       "category": "Relationships",
       "generated_at": "2026-12-09T06:19:12.173603"
+    },
+    {
+      "english": "Good morning, how’s your day going?",
+      "japanese": "おはようございます、今日の調子はどうですか。",
+      "transliteration": "Ohayou gozaimasu, kyou no choushi wa dou desu ka.",
+      "category": "Greetings",
+      "generated_at": "2026-12-09T16:00:19.942804"
+    },
+    {
+      "english": "Hello, welcome! Come on in.",
+      "japanese": "こんにちは、ようこそ！どうぞ入ってください。",
+      "transliteration": "Konnichiwa, youkoso! Douzo haitte kudasai.",
+      "category": "Greetings",
+      "generated_at": "2026-12-09T16:00:19.942818"
+    },
+    {
+      "english": "Hey, nice to see you again.",
+      "japanese": "やあ、また会えてうれしいよ。",
+      "transliteration": "Yaa, mata aete ureshii yo.",
+      "category": "Greetings",
+      "generated_at": "2026-12-09T16:00:19.942820"
     }
   ],
-  "last_updated": "2026-12-09T06:19:12.173606"
+  "last_updated": "2026-12-09T16:00:19.942822"
 }
