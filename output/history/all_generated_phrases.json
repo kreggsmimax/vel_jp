@@ -28342,7 +28342,28 @@
       "transliteration": "Tsui iisugi ta, gomen ne.",
       "category": "Forgiveness",
       "generated_at": "2026-12-10T10:06:45.054200"
+    },
+    {
+      "english": "Do you have vegetarian ramen today?",
+      "japanese": "今日、ベジタリアンのラーメンありますか。",
+      "transliteration": "Kyou, bejitarian no raamen arimasu ka.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-10T17:47:30.927861"
+    },
+    {
+      "english": "Can I get a side of gyoza?",
+      "japanese": "餃子の追加はできますか。",
+      "transliteration": "Gyouza no tsuika wa dekimasu ka.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-10T17:47:30.927873"
+    },
+    {
+      "english": "Could we have two bowls, please?",
+      "japanese": "ラーメンを二つお願いします。",
+      "transliteration": "Raamen o futatsu onegaishimasu.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-10T17:47:30.927875"
     }
   ],
-  "last_updated": "2026-12-10T10:06:45.054203"
+  "last_updated": "2026-12-10T17:47:30.927876"
 }
