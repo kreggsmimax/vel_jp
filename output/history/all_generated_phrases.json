@@ -28300,7 +28300,28 @@
       "transliteration": "Yaa, mata aete ureshii yo.",
       "category": "Greetings",
       "generated_at": "2026-12-09T16:00:19.942820"
+    },
+    {
+      "english": "Hope is yours, right now.",
+      "japanese": "希望は、今すでにあなたのもの。",
+      "transliteration": "Kibou wa, ima suzuni anata no mono",
+      "category": "Hope",
+      "generated_at": "2026-12-10T00:35:58.528758"
+    },
+    {
+      "english": "Even when it’s hard, keep hoping.",
+      "japanese": "つらくても、希望を手放さない。",
+      "transliteration": "Tsurakutemo, kibou o tebanasanai",
+      "category": "Hope",
+      "generated_at": "2026-12-10T00:35:58.528771"
+    },
+    {
+      "english": "One day at a time, hope.",
+      "japanese": "一日ずつ、希望を積み上げよう。",
+      "transliteration": "Ichinichi zutsu, kibou o tsumiageyou",
+      "category": "Hope",
+      "generated_at": "2026-12-10T00:35:58.528772"
     }
   ],
-  "last_updated": "2026-12-09T16:00:19.942822"
+  "last_updated": "2026-12-10T00:35:58.528774"
 }
