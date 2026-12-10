@@ -28321,7 +28321,28 @@
       "transliteration": "Ichinichi zutsu, kibou o tsumiageyou",
       "category": "Hope",
       "generated_at": "2026-12-10T00:35:58.528772"
+    },
+    {
+      "english": "I’m sorry, I didn’t mean it.",
+      "japanese": "ごめんなさい、悪気はなかったよ。",
+      "transliteration": "Gomen nasai, ake ki wa nakatta yo.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T10:06:45.054184"
+    },
+    {
+      "english": "I was wrong, please accept it.",
+      "japanese": "悪かったよ、受け止めてください。",
+      "transliteration": "Warukatta yo, uke tomete kudasai.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T10:06:45.054198"
+    },
+    {
+      "english": "Please forgive me for snapping.",
+      "japanese": "つい言い過ぎた、ごめんね。",
+      "transliteration": "Tsui iisugi ta, gomen ne.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T10:06:45.054200"
     }
   ],
-  "last_updated": "2026-12-10T00:35:58.528774"
+  "last_updated": "2026-12-10T10:06:45.054203"
 }
