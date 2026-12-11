@@ -28384,7 +28384,28 @@
       "transliteration": "Maigetsu no shishutsu genen o kimemashita.",
       "category": "Finance",
       "generated_at": "2026-12-11T03:01:52.617876"
+    },
+    {
+      "english": "My neck is sore, I think.",
+      "japanese": "首が痛いです、たぶん。",
+      "transliteration": "Kubi ga itai desu, tabun.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-11T11:17:35.687522"
+    },
+    {
+      "english": "I hurt my knee falling down.",
+      "japanese": "転んで膝をぶつけました。",
+      "transliteration": "Koronde hiza o butsukemashita.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-11T11:17:35.687540"
+    },
+    {
+      "english": "My ear feels clogged today.",
+      "japanese": "今日は耳がつまっています。",
+      "transliteration": "Kyou wa mimi ga tsumatte imasu.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-11T11:17:35.687541"
     }
   ],
-  "last_updated": "2026-12-11T03:01:52.617877"
+  "last_updated": "2026-12-11T11:17:35.687543"
 }
