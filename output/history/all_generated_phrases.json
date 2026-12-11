@@ -28405,7 +28405,28 @@
       "transliteration": "Kyou wa mimi ga tsumatte imasu.",
       "category": "Body Parts",
       "generated_at": "2026-12-11T11:17:35.687541"
+    },
+    {
+      "english": "Keep showing up, even when tired.",
+      "japanese": "疲れても、ちゃんと続けよう。",
+      "transliteration": "Tsukarete mo, chanto tsuzukeyou",
+      "category": "Growth",
+      "generated_at": "2026-12-11T19:04:32.993773"
+    },
+    {
+      "english": "Take a risk, then learn the outcome.",
+      "japanese": "思い切ってやってみて、結果を学ぶ。",
+      "transliteration": "Omoikkatte yatte mite, kekka o manabu",
+      "category": "Growth",
+      "generated_at": "2026-12-11T19:04:32.993790"
+    },
+    {
+      "english": "Celebrate effort, not just results.",
+      "japanese": "結果だけじゃなく、努力を喜ぼう。",
+      "transliteration": "Kekka dake janaku, doryoku o yorokobou",
+      "category": "Growth",
+      "generated_at": "2026-12-11T19:04:32.993792"
     }
   ],
-  "last_updated": "2026-12-11T11:17:35.687543"
+  "last_updated": "2026-12-11T19:04:32.993794"
 }
