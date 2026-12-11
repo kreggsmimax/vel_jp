@@ -28363,7 +28363,28 @@
       "transliteration": "Raamen o futatsu onegaishimasu.",
       "category": "Restaurant",
       "generated_at": "2026-12-10T17:47:30.927875"
+    },
+    {
+      "english": "I budget for rent and utilities first.",
+      "japanese": "家賃と光熱費を先に予算化します。",
+      "transliteration": "I plan to budget for yachin to kounenhi saki ni yokangaku shimasu.",
+      "category": "Finance",
+      "generated_at": "2026-12-11T03:01:52.617862"
+    },
+    {
+      "english": "Can you tell me the interest rate?",
+      "japanese": "利息の割合はいくらですか。",
+      "transliteration": "Rishoku no wariai wa ikura desu ka.",
+      "category": "Finance",
+      "generated_at": "2026-12-11T03:01:52.617874"
+    },
+    {
+      "english": "I set a monthly spending limit.",
+      "japanese": "毎月の支出上限を決めました。",
+      "transliteration": "Maigetsu no shishutsu genen o kimemashita.",
+      "category": "Finance",
+      "generated_at": "2026-12-11T03:01:52.617876"
     }
   ],
-  "last_updated": "2026-12-10T17:47:30.927876"
+  "last_updated": "2026-12-11T03:01:52.617877"
 }
