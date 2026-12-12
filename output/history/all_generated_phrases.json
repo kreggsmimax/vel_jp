@@ -28426,7 +28426,28 @@
       "transliteration": "Kekka dake janaku, doryoku o yorokobou",
       "category": "Growth",
       "generated_at": "2026-12-11T19:04:32.993792"
+    },
+    {
+      "english": "Turn a small idea into something.",
+      "japanese": "小さなアイデアを形にする。",
+      "transliteration": "Chiisana aidea o kata ni suru.",
+      "category": "Creativity",
+      "generated_at": "2026-12-12T03:01:53.216012"
+    },
+    {
+      "english": "Sketch quickly, then decide what stays.",
+      "japanese": "ラフに描いて、残すものを決めよう。",
+      "transliteration": "Rafu ni kaite, nokosu mono o kimeyou.",
+      "category": "Creativity",
+      "generated_at": "2026-12-12T03:01:53.216026"
+    },
+    {
+      "english": "Rewrite it, and keep the good parts.",
+      "japanese": "書き直して、いいところは残す。",
+      "transliteration": "Kaki naoshite, ii tokoro wa nokosu.",
+      "category": "Creativity",
+      "generated_at": "2026-12-12T03:01:53.216027"
     }
   ],
-  "last_updated": "2026-12-11T19:04:32.993794"
+  "last_updated": "2026-12-12T03:01:53.216028"
 }
