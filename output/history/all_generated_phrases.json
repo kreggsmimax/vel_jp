@@ -28468,7 +28468,28 @@
       "transliteration": "IC kaado wa doko de kaemasu ka.",
       "category": "Travel",
       "generated_at": "2026-12-12T11:39:12.833306"
+    },
+    {
+      "english": "Please log me in to the app.",
+      "japanese": "アプリにログインしてください。",
+      "transliteration": "Apuri ni roguin shite kudasai.",
+      "category": "Technology",
+      "generated_at": "2026-12-12T17:47:47.007131"
+    },
+    {
+      "english": "Could you update my software today?",
+      "japanese": "今日ソフトを更新してくれますか。",
+      "transliteration": "Kyou sofuto o kou shin shite kuremasu ka.",
+      "category": "Technology",
+      "generated_at": "2026-12-12T17:47:47.007148"
+    },
+    {
+      "english": "I need to clear the app cache.",
+      "japanese": "アプリのキャッシュを消したいです。",
+      "transliteration": "Apuri no kyasshu o keshitai desu.",
+      "category": "Technology",
+      "generated_at": "2026-12-12T17:47:47.007151"
     }
   ],
-  "last_updated": "2026-12-12T11:39:12.833308"
+  "last_updated": "2026-12-12T17:47:47.007153"
 }
