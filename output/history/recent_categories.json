@@ -2,7 +2,6 @@
   "date": null,
   "last_3_days": [],
   "recent_categories": [
-    "Culture",
     "Directions",
     "Animals",
     "Friendship",
@@ -26,7 +25,8 @@
     "Travel",
     "Technology",
     "Happiness",
-    "Education"
+    "Education",
+    "Emergency"
   ],
-  "last_updated": "2026-12-13T09:23:29.592024"
+  "last_updated": "2026-12-13T17:05:09.095485"
 }

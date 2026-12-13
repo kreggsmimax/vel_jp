@@ -28531,7 +28531,28 @@
       "transliteration": "Mou sukoshi yukkuri hanashite kudasai.",
       "category": "Education",
       "generated_at": "2026-12-13T09:23:36.742823"
+    },
+    {
+      "english": "Help me, something is wrong here.",
+      "japanese": "助けてください、ここがおかしいです。",
+      "transliteration": "Tasuke te kudasai, koko ga okashii desu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-13T17:05:16.575002"
+    },
+    {
+      "english": "Call the police, please, now.",
+      "japanese": "警察を呼んでください、いますぐ。",
+      "transliteration": "Keisatsu o yonde kudasai, imasugu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-13T17:05:16.575015"
+    },
+    {
+      "english": "I think I'm having an accident.",
+      "japanese": "事故かもしれません、助けて。",
+      "transliteration": "Jiko kamo shiremasen, tasukete.",
+      "category": "Emergency",
+      "generated_at": "2026-12-13T17:05:16.575017"
     }
   ],
-  "last_updated": "2026-12-13T09:23:36.742825"
+  "last_updated": "2026-12-13T17:05:16.575019"
 }
