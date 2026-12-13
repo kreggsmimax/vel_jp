@@ -28510,7 +28510,28 @@
       "transliteration": "Watashi wa, ochitsuki o erabu.",
       "category": "Happiness",
       "generated_at": "2026-12-13T01:48:23.485477"
+    },
+    {
+      "english": "I go to class on Saturdays.",
+      "japanese": "土曜日に授業へ行きます。",
+      "transliteration": "Doyoubi ni jugyou e ikimasu.",
+      "category": "Education",
+      "generated_at": "2026-12-13T09:23:36.742809"
+    },
+    {
+      "english": "I write new words in my notebook.",
+      "japanese": "新しい単語をノートに書きます。",
+      "transliteration": "Atarashii tango o nooto ni kakimasu.",
+      "category": "Education",
+      "generated_at": "2026-12-13T09:23:36.742821"
+    },
+    {
+      "english": "Please speak a little more slowly.",
+      "japanese": "もう少しゆっくり話してください。",
+      "transliteration": "Mou sukoshi yukkuri hanashite kudasai.",
+      "category": "Education",
+      "generated_at": "2026-12-13T09:23:36.742823"
     }
   ],
-  "last_updated": "2026-12-13T01:48:23.485478"
+  "last_updated": "2026-12-13T09:23:36.742825"
 }
