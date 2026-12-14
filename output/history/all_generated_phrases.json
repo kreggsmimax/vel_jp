@@ -28594,7 +28594,28 @@
       "transliteration": "Ima, sukoshi samishii.",
       "category": "Feelings",
       "generated_at": "2026-12-14T09:47:40.355045"
+    },
+    {
+      "english": "I’m training my badminton footwork.",
+      "japanese": "バドミントンのフットワークを練習中です。",
+      "transliteration": "Badoruminton no futtowaku o renshuu chuu desu.",
+      "category": "Sports",
+      "generated_at": "2026-12-14T18:37:43.457878"
+    },
+    {
+      "english": "Please hold the ball for me.",
+      "japanese": "そのボール、ちょっと持っててください。",
+      "transliteration": "Sono booru, chotto motte te kudasai.",
+      "category": "Sports",
+      "generated_at": "2026-12-14T18:37:43.457897"
+    },
+    {
+      "english": "I can’t catch that fast throw.",
+      "japanese": "あの速い投げ、捕れないよ。",
+      "transliteration": "Ano hayai nage, tsukmenai yo.",
+      "category": "Sports",
+      "generated_at": "2026-12-14T18:37:43.457899"
     }
   ],
-  "last_updated": "2026-12-14T09:47:40.355047"
+  "last_updated": "2026-12-14T18:37:43.457902"
 }
