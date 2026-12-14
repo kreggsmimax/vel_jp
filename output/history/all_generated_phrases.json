@@ -28552,7 +28552,28 @@
       "transliteration": "Jiko kamo shiremasen, tasukete.",
       "category": "Emergency",
       "generated_at": "2026-12-13T17:05:16.575017"
+    },
+    {
+      "english": "You’re building skills with every effort.",
+      "japanese": "その努力が力になります。",
+      "transliteration": "Sono doryoku ga chikara ni narimasu",
+      "category": "Success",
+      "generated_at": "2026-12-14T01:34:44.858949"
+    },
+    {
+      "english": "Slow is fine, steady wins anyway.",
+      "japanese": "ゆっくりでも、ちゃんと進む。",
+      "transliteration": "Yukkuri demo, chanto susumu",
+      "category": "Success",
+      "generated_at": "2026-12-14T01:34:44.858963"
+    },
+    {
+      "english": "Show up, even when you’re nervous.",
+      "japanese": "不安でも、行動しよう。",
+      "transliteration": "Fuan demo, koudou shiyou",
+      "category": "Success",
+      "generated_at": "2026-12-14T01:34:44.858965"
     }
   ],
-  "last_updated": "2026-12-13T17:05:16.575019"
+  "last_updated": "2026-12-14T01:34:44.858968"
 }
