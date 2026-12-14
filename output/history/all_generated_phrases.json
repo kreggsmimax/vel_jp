@@ -28573,7 +28573,28 @@
       "transliteration": "Fuan demo, koudou shiyou",
       "category": "Success",
       "generated_at": "2026-12-14T01:34:44.858965"
+    },
+    {
+      "english": "I feel safe, with you nearby.",
+      "japanese": "あなたのそばで、安心してる。",
+      "transliteration": "Anata no soba de, anshin shiteru.",
+      "category": "Feelings",
+      "generated_at": "2026-12-14T09:47:40.355024"
+    },
+    {
+      "english": "My heart is warm, today.",
+      "japanese": "胸があったかい、今日。",
+      "transliteration": "Mune ga atatakai, kyou.",
+      "category": "Feelings",
+      "generated_at": "2026-12-14T09:47:40.355042"
+    },
+    {
+      "english": "I’m a little lonely, right now.",
+      "japanese": "いま、少しさみしい。",
+      "transliteration": "Ima, sukoshi samishii.",
+      "category": "Feelings",
+      "generated_at": "2026-12-14T09:47:40.355045"
     }
   ],
-  "last_updated": "2026-12-14T01:34:44.858968"
+  "last_updated": "2026-12-14T09:47:40.355047"
 }
