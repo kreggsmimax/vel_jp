@@ -28657,7 +28657,28 @@
       "transliteration": "Hakkiri itte, tsugi e ikou.",
       "category": "Confidence",
       "generated_at": "2026-12-15T15:53:36.419690"
+    },
+    {
+      "english": "I sit up, feel the morning air.",
+      "japanese": "体を起こして、朝の空気を感じる。",
+      "transliteration": "Karada o okoshite, asa no kuuki o kanjiru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T22:43:03.489795"
+    },
+    {
+      "english": "I open the window, let in fresh air.",
+      "japanese": "窓を開けて、新しい空気を入れる。",
+      "transliteration": "Mado o akete, atarashii kuuki o ireru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T22:43:03.489807"
+    },
+    {
+      "english": "I check the weather, then decide.",
+      "japanese": "天気を見て、それから決める。",
+      "transliteration": "Tenki o mite, soko kara kimeru.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T22:43:03.489809"
     }
   ],
-  "last_updated": "2026-12-15T15:53:36.419692"
+  "last_updated": "2026-12-15T22:43:03.489811"
 }
