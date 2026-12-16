@@ -28699,7 +28699,28 @@
       "transliteration": "Futou o ato mittsu onegaishimasu",
       "category": "Numbers",
       "generated_at": "2026-12-16T04:40:17.805201"
+    },
+    {
+      "english": "Relax your shoulders, keep steady pace.",
+      "japanese": "肩の力を抜いて、ゆっくり進もう。",
+      "transliteration": "Kata no chikara o nuite, yukkuri susumou.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T09:41:20.380166"
+    },
+    {
+      "english": "Set a limit, then take a breath.",
+      "japanese": "限界を決めて、ひと息つこう。",
+      "transliteration": "Genkai o kimete, hitoiki tsukou.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T09:41:20.380177"
+    },
+    {
+      "english": "Before reacting, pause and choose calm.",
+      "japanese": "反応する前に、いったん落ち着こう。",
+      "transliteration": "Hannou suru mae ni, itt an ochitsukou.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T09:41:20.380180"
     }
   ],
-  "last_updated": "2026-12-16T04:40:17.805203"
+  "last_updated": "2026-12-16T09:41:20.380182"
 }
