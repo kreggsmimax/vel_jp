@@ -28678,7 +28678,28 @@
       "transliteration": "Tenki o mite, soko kara kimeru.",
       "category": "Daily Routine",
       "generated_at": "2026-12-15T22:43:03.489809"
+    },
+    {
+      "english": "I have one ticket left.",
+      "japanese": "チケットが一枚だけ残ってます。",
+      "transliteration": "Chiketto ga ichimai dake nokottemasu",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T04:40:17.805182"
+    },
+    {
+      "english": "Please give me two bananas.",
+      "japanese": "バナナを二本ください。",
+      "transliteration": "Banana o nihon kudasai",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T04:40:17.805200"
+    },
+    {
+      "english": "I need three more envelopes.",
+      "japanese": "封筒をあと三つお願いします。",
+      "transliteration": "Futou o ato mittsu onegaishimasu",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T04:40:17.805201"
     }
   ],
-  "last_updated": "2026-12-15T22:43:03.489811"
+  "last_updated": "2026-12-16T04:40:17.805203"
 }
