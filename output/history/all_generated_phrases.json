@@ -28720,7 +28720,28 @@
       "transliteration": "Hannou suru mae ni, itt an ochitsukou.",
       "category": "Balance",
       "generated_at": "2026-12-16T09:41:20.380180"
+    },
+    {
+      "english": "Keep your head up, keep going.",
+      "japanese": "気を落とさず、進み続けよう。",
+      "transliteration": "Ki o otosazu, susumi tsuzukeyou.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T14:01:14.044391"
+    },
+    {
+      "english": "Breathe, then face the next challenge.",
+      "japanese": "深呼吸して、次の壁に向かおう。",
+      "transliteration": "Shin kokyuu shite, tsugi no kabe ni mukayou.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T14:01:14.044408"
+    },
+    {
+      "english": "Show up, even when it’s tough.",
+      "japanese": "つらくても、ちゃんと行こう。",
+      "transliteration": "Tsurakutemo, chanto ikou.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T14:01:14.044410"
     }
   ],
-  "last_updated": "2026-12-16T09:41:20.380182"
+  "last_updated": "2026-12-16T14:01:14.044412"
 }
