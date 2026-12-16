@@ -28741,7 +28741,28 @@
       "transliteration": "Tsurakutemo, chanto ikou.",
       "category": "Strength",
       "generated_at": "2026-12-16T14:01:14.044410"
+    },
+    {
+      "english": "Learn from errors, keep moving forward",
+      "japanese": "失敗から学んで, 前へ進もう",
+      "transliteration": "Shippai kara manande, mae e susumou",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T19:47:42.811522"
+    },
+    {
+      "english": "Practice daily, even in short bursts",
+      "japanese": "短くても, 毎日練習しよう",
+      "transliteration": "Mijikukute mo, mainichi renshuuyou",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T19:47:42.811534"
+    },
+    {
+      "english": "Ask questions when you’re unsure",
+      "japanese": "わからない時は, 質問してみよう",
+      "transliteration": "Wakaranai toki wa, shitsumon shite miyou",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T19:47:42.811535"
     }
   ],
-  "last_updated": "2026-12-16T14:01:14.044412"
+  "last_updated": "2026-12-16T19:47:42.811537"
 }
