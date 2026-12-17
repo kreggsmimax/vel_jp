@@ -28804,7 +28804,28 @@
       "transliteration": "Kono iro ga suki desu. Kore de onegaishimasu.",
       "category": "Shopping",
       "generated_at": "2026-12-17T09:20:01.039053"
+    },
+    {
+      "english": "Thanks for hearing me out, friend.",
+      "japanese": "話を聞いてくれて、ありがとうね。",
+      "transliteration": "Hanashi wo kiite kurete, arigatou ne.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T16:16:43.092256"
+    },
+    {
+      "english": "Even on bad days, we try.",
+      "japanese": "嫌な日も、二人でがんばろう。",
+      "transliteration": "Iya na hi mo, futari de ganbarou.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T16:16:43.092274"
+    },
+    {
+      "english": "I’m always rooting for you.",
+      "japanese": "いつも君を応援してるよ。",
+      "transliteration": "Itsumo kimi wo ouen shiteru yo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-17T16:16:43.092276"
     }
   ],
-  "last_updated": "2026-12-17T09:20:01.039055"
+  "last_updated": "2026-12-17T16:16:43.092277"
 }
