@@ -28783,7 +28783,28 @@
       "transliteration": "Shoubun o hikaeme ni shite kudasai.",
       "category": "Food",
       "generated_at": "2026-12-17T02:00:02.828366"
+    },
+    {
+      "english": "Can I try it on here?",
+      "japanese": "ここで試着してもいいですか？",
+      "transliteration": "Koko de shichaku shite mo ii desu ka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-17T09:20:01.039034"
+    },
+    {
+      "english": "Do you have a smaller option?",
+      "japanese": "もう少し小さいのはありますか？",
+      "transliteration": "Mou sukoshi chiisai no wa arimasu ka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-17T09:20:01.039049"
+    },
+    {
+      "english": "I like the color, please.",
+      "japanese": "この色が好きです。これでお願いします。",
+      "transliteration": "Kono iro ga suki desu. Kore de onegaishimasu.",
+      "category": "Shopping",
+      "generated_at": "2026-12-17T09:20:01.039053"
     }
   ],
-  "last_updated": "2026-12-17T02:00:02.828367"
+  "last_updated": "2026-12-17T09:20:01.039055"
 }
