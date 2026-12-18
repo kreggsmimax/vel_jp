@@ -28867,7 +28867,28 @@
       "transliteration": "Hakkiri itte, shinkokyuu.",
       "category": "Courage",
       "generated_at": "2026-12-18T09:13:30.439908"
+    },
+    {
+      "english": "Excuse me, what time is it?",
+      "japanese": "すみません、いま何時ですか。",
+      "transliteration": "Sumimasen, ima nanji desu ka.",
+      "category": "Time",
+      "generated_at": "2026-12-18T16:04:16.007745"
+    },
+    {
+      "english": "It’s almost six now.",
+      "japanese": "いま、もうすぐ六時です。",
+      "transliteration": "Ima, mou sugu rokuji desu.",
+      "category": "Time",
+      "generated_at": "2026-12-18T16:04:16.007759"
+    },
+    {
+      "english": "I’ll be there at 8 sharp.",
+      "japanese": "八時きっかりに行きます。",
+      "transliteration": "Hachiji kikkar ni ikimasu.",
+      "category": "Time",
+      "generated_at": "2026-12-18T16:04:16.007761"
     }
   ],
-  "last_updated": "2026-12-18T09:13:30.439911"
+  "last_updated": "2026-12-18T16:04:16.007764"
 }
