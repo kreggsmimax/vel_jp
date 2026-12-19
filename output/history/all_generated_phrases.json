@@ -28930,7 +28930,28 @@
       "transliteration": "Kyō, hitotsu shūkan o kaeyō.",
       "category": "Self Improvement",
       "generated_at": "2026-12-19T08:56:06.799684"
+    },
+    {
+      "english": "Wow, that horse is running fast.",
+      "japanese": "わあ、あの馬が速く走ってる。",
+      "transliteration": "Waa, ano uma ga hayaku hashitteru.",
+      "category": "Animals",
+      "generated_at": "2026-12-19T15:22:30.328926"
+    },
+    {
+      "english": "Shh, the cat is sleeping again.",
+      "japanese": "しーっ、また猫が寝てる。",
+      "transliteration": "Shii, mata neko ga neteru.",
+      "category": "Animals",
+      "generated_at": "2026-12-19T15:22:30.328943"
+    },
+    {
+      "english": "Look at that dog, it’s thinking.",
+      "japanese": "ほら、その犬、考えてるみたい。",
+      "transliteration": "Hora, sono inu, kangaeteru mitai.",
+      "category": "Animals",
+      "generated_at": "2026-12-19T15:22:30.328944"
     }
   ],
-  "last_updated": "2026-12-19T08:56:06.799686"
+  "last_updated": "2026-12-19T15:22:30.328946"
 }
