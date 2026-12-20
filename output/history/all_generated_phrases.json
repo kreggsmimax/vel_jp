@@ -28972,7 +28972,28 @@
       "transliteration": "Okaeri, choushi wa dou?",
       "category": "Greetings",
       "generated_at": "2026-12-20T00:18:49.260136"
+    },
+    {
+      "english": "Do you have this dress in blue?",
+      "japanese": "このワンピース、青はありますか。",
+      "transliteration": "Kono wano pi-su, ao wa arimasu ka.",
+      "category": "Clothes",
+      "generated_at": "2026-12-20T09:03:03.881226"
+    },
+    {
+      "english": "My coat is missing a button.",
+      "japanese": "コートのボタンが一つなくなった。",
+      "transliteration": "Ko-to no botan ga hitotsu nakunatta.",
+      "category": "Clothes",
+      "generated_at": "2026-12-20T09:03:03.881244"
+    },
+    {
+      "english": "I think my scarf is inside out.",
+      "japanese": "マフラー、裏返しみたい。",
+      "transliteration": "Mafura, uragaeshi mitai.",
+      "category": "Clothes",
+      "generated_at": "2026-12-20T09:03:03.881246"
     }
   ],
-  "last_updated": "2026-12-20T00:18:49.260138"
+  "last_updated": "2026-12-20T09:03:03.881248"
 }
