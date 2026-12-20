@@ -28993,7 +28993,28 @@
       "transliteration": "Mafura, uragaeshi mitai.",
       "category": "Clothes",
       "generated_at": "2026-12-20T09:03:03.881246"
+    },
+    {
+      "english": "I notice my breath, and soften.",
+      "japanese": "息を数えて、心をゆるめる。",
+      "transliteration": "Iki o kazoete, kokoro o yurumeru.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-20T15:33:32.792142"
+    },
+    {
+      "english": "I return to the present, gently.",
+      "japanese": "いまに戻る、そっと。",
+      "transliteration": "Ima ni modoru, sotto.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-20T15:33:32.792156"
+    },
+    {
+      "english": "Let thoughts pass, like clouds drifting.",
+      "japanese": "考えを雲みたいに流す。",
+      "transliteration": "Kangae o kumo mitai ni nagasu.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-20T15:33:32.792158"
     }
   ],
-  "last_updated": "2026-12-20T09:03:03.881248"
+  "last_updated": "2026-12-20T15:33:32.792160"
 }
