@@ -28951,7 +28951,28 @@
       "transliteration": "Hora, sono inu, kangaeteru mitai.",
       "category": "Animals",
       "generated_at": "2026-12-19T15:22:30.328944"
+    },
+    {
+      "english": "Hi there, how’s your day today?",
+      "japanese": "こんにちは、今日はいかがですか。",
+      "transliteration": "Konnichiwa, kyou wa ikaga desu ka.",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T00:18:49.260117"
+    },
+    {
+      "english": "Good morning, long day ahead?",
+      "japanese": "おはよう、今日も一日がんばる？",
+      "transliteration": "Ohayou, kyou mo ichinichi ganbaru?",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T00:18:49.260134"
+    },
+    {
+      "english": "Hello, welcome back, how are you?",
+      "japanese": "おかえり、調子はどう？",
+      "transliteration": "Okaeri, choushi wa dou?",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T00:18:49.260136"
     }
   ],
-  "last_updated": "2026-12-19T15:22:30.328946"
+  "last_updated": "2026-12-20T00:18:49.260138"
 }
