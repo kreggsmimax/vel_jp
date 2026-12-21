@@ -29035,7 +29035,28 @@
       "transliteration": "Jikan o kurete, yasashiku shite kurete kansha shimasu.",
       "category": "Gratitude",
       "generated_at": "2026-12-21T00:52:24.765267"
+    },
+    {
+      "english": "How much is this fare?",
+      "japanese": "この運賃はいくらですか。",
+      "transliteration": "Kono unchin wa ikura desu ka.",
+      "category": "Travel",
+      "generated_at": "2026-12-21T10:09:08.282181"
+    },
+    {
+      "english": "I’d like to check my luggage.",
+      "japanese": "荷物を預けたいです。",
+      "transliteration": "Nimotsu o azuketai desu.",
+      "category": "Travel",
+      "generated_at": "2026-12-21T10:09:08.282196"
+    },
+    {
+      "english": "Can I store my bag here?",
+      "japanese": "ここに荷物を預けられますか。",
+      "transliteration": "Koko ni nimotsu o azukerarremasu ka.",
+      "category": "Travel",
+      "generated_at": "2026-12-21T10:09:08.282198"
     }
   ],
-  "last_updated": "2026-12-21T00:52:24.765269"
+  "last_updated": "2026-12-21T10:09:08.282199"
 }
