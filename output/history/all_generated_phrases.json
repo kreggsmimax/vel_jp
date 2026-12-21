@@ -29056,7 +29056,28 @@
       "transliteration": "Koko ni nimotsu o azukerarremasu ka.",
       "category": "Travel",
       "generated_at": "2026-12-21T10:09:08.282198"
+    },
+    {
+      "english": "Wishing you a peaceful holiday season.",
+      "japanese": "穏やかな休日を過ごせますように。",
+      "transliteration": "Odayakana kyuujitsu o sugoshiemasu you ni.",
+      "category": "Holidays",
+      "generated_at": "2026-12-21T19:40:53.915529"
+    },
+    {
+      "english": "Have fun, and stay safe during breaks.",
+      "japanese": "休み中も楽しく、無事に過ごしてね。",
+      "transliteration": "Yasumi chuu mo tanoshiku, buji ni sugoshi te ne.",
+      "category": "Holidays",
+      "generated_at": "2026-12-21T19:40:53.915543"
+    },
+    {
+      "english": "May your days be calm and bright.",
+      "japanese": "毎日が穏やかで明るいといいね。",
+      "transliteration": "Mainichi ga odayaka de akarui to iine.",
+      "category": "Holidays",
+      "generated_at": "2026-12-21T19:40:53.915545"
     }
   ],
-  "last_updated": "2026-12-21T10:09:08.282199"
+  "last_updated": "2026-12-21T19:40:53.915546"
 }
