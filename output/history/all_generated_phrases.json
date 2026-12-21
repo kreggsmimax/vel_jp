@@ -29014,7 +29014,28 @@
       "transliteration": "Kangae o kumo mitai ni nagasu.",
       "category": "Inner Peace",
       "generated_at": "2026-12-20T15:33:32.792158"
+    },
+    {
+      "english": "Thank you, for cheering me on.",
+      "japanese": "応援してくれて、ありがとうございます。",
+      "transliteration": "O-en shite kurete, arigatou gozaimasu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-21T00:52:24.765253"
+    },
+    {
+      "english": "Thanks, I needed your help today.",
+      "japanese": "助けてくれて、今日ほんとうに助かった。",
+      "transliteration": "Tasukete kurete, kyou hontou ni tasukatta.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-21T00:52:24.765265"
+    },
+    {
+      "english": "I’m grateful for your time and care.",
+      "japanese": "時間をくれて、やさしくしてくれて感謝します。",
+      "transliteration": "Jikan o kurete, yasashiku shite kurete kansha shimasu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-21T00:52:24.765267"
     }
   ],
-  "last_updated": "2026-12-20T15:33:32.792160"
+  "last_updated": "2026-12-21T00:52:24.765269"
 }
