@@ -29098,7 +29098,28 @@
       "transliteration": "Tabun, kyou wa ato de yuki ga furu yo.",
       "category": "Weather",
       "generated_at": "2026-12-22T02:58:40.279979"
+    },
+    {
+      "english": "We kissed, and laughed for a moment.",
+      "japanese": "私たちはキスして, しばらく笑った。",
+      "transliteration": "Watashitachi wa kisu shite, shiburaku waratta.",
+      "category": "Relationships",
+      "generated_at": "2026-12-22T09:53:36.893849"
+    },
+    {
+      "english": "She sent a sweet message, today.",
+      "japanese": "彼女は甘いメッセージを送ってくれた。",
+      "transliteration": "Kanojo wa amai messeeji o okutte kureta.",
+      "category": "Relationships",
+      "generated_at": "2026-12-22T09:53:36.893862"
+    },
+    {
+      "english": "He apologized, and meant it.",
+      "japanese": "彼は謝って, 本気だった。",
+      "transliteration": "Kare wa ayatte, honki datta.",
+      "category": "Relationships",
+      "generated_at": "2026-12-22T09:53:36.893864"
     }
   ],
-  "last_updated": "2026-12-22T02:58:40.279981"
+  "last_updated": "2026-12-22T09:53:36.893866"
 }
