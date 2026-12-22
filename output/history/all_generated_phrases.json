@@ -29077,7 +29077,28 @@
       "transliteration": "Mainichi ga odayaka de akarui to iine.",
       "category": "Holidays",
       "generated_at": "2026-12-21T19:40:53.915545"
+    },
+    {
+      "english": "The weather is warm today, wow.",
+      "japanese": "今日は天気があったかいね、まあ。",
+      "transliteration": "Kyou wa tenki ga atatakai ne, maa.",
+      "category": "Weather",
+      "generated_at": "2026-12-22T02:58:40.279961"
+    },
+    {
+      "english": "It’s getting windy, so dress warm.",
+      "japanese": "風が強くなってきたから、あったかくね。",
+      "transliteration": "Kaze ga tsuyoku natte kita kara, atatakai ne.",
+      "category": "Weather",
+      "generated_at": "2026-12-22T02:58:40.279977"
+    },
+    {
+      "english": "I think it’ll snow later today.",
+      "japanese": "たぶん、今日はあとで雪が降るよ。",
+      "transliteration": "Tabun, kyou wa ato de yuki ga furu yo.",
+      "category": "Weather",
+      "generated_at": "2026-12-22T02:58:40.279979"
     }
   ],
-  "last_updated": "2026-12-21T19:40:53.915546"
+  "last_updated": "2026-12-22T02:58:40.279981"
 }
