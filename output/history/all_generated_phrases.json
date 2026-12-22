@@ -29119,7 +29119,28 @@
       "transliteration": "Kare wa ayatte, honki datta.",
       "category": "Relationships",
       "generated_at": "2026-12-22T09:53:36.893864"
+    },
+    {
+      "english": "Hold hope, even if things change fast.",
+      "japanese": "希望を持って、変わってもあきらめない。",
+      "transliteration": "Kibou o motte, kawatte mo akiramenai.",
+      "category": "Hope",
+      "generated_at": "2026-12-22T17:24:03.731616"
+    },
+    {
+      "english": "When doubt hits, choose hope again.",
+      "japanese": "迷いが来たら、もう一度希望を選ぶ。",
+      "transliteration": "Mayoi ga kitara, mou ichido kibou o erabu.",
+      "category": "Hope",
+      "generated_at": "2026-12-22T17:24:03.731632"
+    },
+    {
+      "english": "Hope makes room for your next try.",
+      "japanese": "希望が、次の挑戦の場所を作る。",
+      "transliteration": "Kibou ga, tsugi no chousen no basho o tsukuru.",
+      "category": "Hope",
+      "generated_at": "2026-12-22T17:24:03.731633"
     }
   ],
-  "last_updated": "2026-12-22T09:53:36.893866"
+  "last_updated": "2026-12-22T17:24:03.731635"
 }
