@@ -29161,7 +29161,28 @@
       "transliteration": "Wakaru koto o tsukatte, hitsuyō nara kiite miyō.",
       "category": "Motivation",
       "generated_at": "2026-12-23T01:53:25.625065"
+    },
+    {
+      "english": "How much is this? Please.",
+      "japanese": "これはいくらですか。",
+      "transliteration": "Kore wa ikura desu ka.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-23T09:38:06.617021"
+    },
+    {
+      "english": "Where is the bus stop?",
+      "japanese": "バス停はどこですか。",
+      "transliteration": "Basu-tei wa doko desu ka.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-23T09:38:06.617036"
+    },
+    {
+      "english": "I’d like to buy a ticket.",
+      "japanese": "切符を買いたいです。",
+      "transliteration": "Kippu o kaitai desu.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-23T09:38:06.617037"
     }
   ],
-  "last_updated": "2026-12-23T01:53:25.625067"
+  "last_updated": "2026-12-23T09:38:06.617039"
 }
