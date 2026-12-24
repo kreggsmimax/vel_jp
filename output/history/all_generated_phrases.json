@@ -29245,7 +29245,28 @@
       "transliteration": "Oka no ue o kumo ga nagarete iru.",
       "category": "Nature",
       "generated_at": "2026-12-24T09:54:09.932715"
+    },
+    {
+      "english": "Thank you, that was thoughtful.",
+      "japanese": "ありがとう、気をつかってくれて。",
+      "transliteration": "Arigatou, ki o tsuka tte kure te.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T17:01:12.945887"
+    },
+    {
+      "english": "Here you go, with care.",
+      "japanese": "どうぞ、ていねいに受け取って。",
+      "transliteration": "Douzo, teinei ni uketotte.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T17:01:12.945903"
+    },
+    {
+      "english": "No problem, I’ve got you covered.",
+      "japanese": "大丈夫、私がやるよ。",
+      "transliteration": "Daijoubu, watashi ga yaru yo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T17:01:12.945906"
     }
   ],
-  "last_updated": "2026-12-24T09:54:09.932717"
+  "last_updated": "2026-12-24T17:01:12.945908"
 }
