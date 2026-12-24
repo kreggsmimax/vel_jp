@@ -29224,7 +29224,28 @@
       "transliteration": "Kore wa zaiko arimasu ka.",
       "category": "Common Expressions",
       "generated_at": "2026-12-24T02:05:10.088261"
+    },
+    {
+      "english": "The river sounds calm this morning.",
+      "japanese": "今朝、川の音が静かだ。",
+      "transliteration": "Kesa, kawa no oto ga shizuka da.",
+      "category": "Nature",
+      "generated_at": "2026-12-24T09:54:09.932702"
+    },
+    {
+      "english": "The leaves are turning golden already.",
+      "japanese": "もう葉っぱが黄色くなってきた。",
+      "transliteration": "Mou happa ga kiiroku natte kita.",
+      "category": "Nature",
+      "generated_at": "2026-12-24T09:54:09.932713"
+    },
+    {
+      "english": "Clouds are drifting across the hills.",
+      "japanese": "丘の上を雲が流れている。",
+      "transliteration": "Oka no ue o kumo ga nagarete iru.",
+      "category": "Nature",
+      "generated_at": "2026-12-24T09:54:09.932715"
     }
   ],
-  "last_updated": "2026-12-24T02:05:10.088263"
+  "last_updated": "2026-12-24T09:54:09.932717"
 }
