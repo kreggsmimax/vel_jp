@@ -29203,7 +29203,28 @@
       "transliteration": "Kyou, mazu hitotsu yatte miyou.",
       "category": "Inspiration",
       "generated_at": "2026-12-23T17:02:28.372167"
+    },
+    {
+      "english": "Where can I buy tickets?",
+      "japanese": "チケットはどこで買えますか。",
+      "transliteration": "Chiketto wa doko de kaemasu ka.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-24T02:05:10.088247"
+    },
+    {
+      "english": "I’d like to pay in cash.",
+      "japanese": "現金で払いたいです。",
+      "transliteration": "Genkin de hara itai desu.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-24T02:05:10.088259"
+    },
+    {
+      "english": "Is this item in stock?",
+      "japanese": "これは在庫ありますか。",
+      "transliteration": "Kore wa zaiko arimasu ka.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-24T02:05:10.088261"
     }
   ],
-  "last_updated": "2026-12-23T17:02:28.372169"
+  "last_updated": "2026-12-24T02:05:10.088263"
 }
