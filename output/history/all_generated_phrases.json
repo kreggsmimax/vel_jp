@@ -29287,7 +29287,28 @@
       "transliteration": "Anata no te ga, watashi ni pitta-ri.",
       "category": "Love",
       "generated_at": "2026-12-25T02:00:34.168438"
+    },
+    {
+      "english": "I love this song, so much.",
+      "japanese": "この歌、だいすきだよ。",
+      "transliteration": "Kono uta, daisuki da yo.",
+      "category": "Music",
+      "generated_at": "2026-12-25T09:56:40.422932"
+    },
+    {
+      "english": "Turn it up a little, please.",
+      "japanese": "もう少し大きくして、ね。",
+      "transliteration": "Mou sukoshi ookiku shite, ne.",
+      "category": "Music",
+      "generated_at": "2026-12-25T09:56:40.422945"
+    },
+    {
+      "english": "Please turn it down for me.",
+      "japanese": "少し音を下げてください。",
+      "transliteration": "Sukoshi oto o sagete kudasai.",
+      "category": "Music",
+      "generated_at": "2026-12-25T09:56:40.422947"
     }
   ],
-  "last_updated": "2026-12-25T02:00:34.168442"
+  "last_updated": "2026-12-25T09:56:40.422949"
 }
