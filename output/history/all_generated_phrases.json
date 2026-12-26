@@ -29329,7 +29329,28 @@
       "transliteration": "Aserazu, yukkuri yarou.",
       "category": "Strength",
       "generated_at": "2026-12-25T17:02:51.241400"
+    },
+    {
+      "english": "I have four pens, right now.",
+      "japanese": "いまペンが四本あります。",
+      "transliteration": "Ima pen ga yonbon arimasu.",
+      "category": "Numbers",
+      "generated_at": "2026-12-26T01:56:37.243398"
+    },
+    {
+      "english": "Take one more cookie, please.",
+      "japanese": "クッキーをもう一枚どうぞ。",
+      "transliteration": "Kukkī o mō ichimai dōzo.",
+      "category": "Numbers",
+      "generated_at": "2026-12-26T01:56:37.243413"
+    },
+    {
+      "english": "I’ll be there in nine minutes.",
+      "japanese": "九分で着きます。",
+      "transliteration": "Kyūfun de tsukimasu.",
+      "category": "Numbers",
+      "generated_at": "2026-12-26T01:56:37.243415"
     }
   ],
-  "last_updated": "2026-12-25T17:02:51.241402"
+  "last_updated": "2026-12-26T01:56:37.243418"
 }
