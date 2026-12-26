@@ -29350,7 +29350,28 @@
       "transliteration": "Kyūfun de tsukimasu.",
       "category": "Numbers",
       "generated_at": "2026-12-26T01:56:37.243415"
+    },
+    {
+      "english": "Set a small goal, then begin",
+      "japanese": "小さな目標を決めて、始めよう",
+      "transliteration": "Chiisana mokuhyou o kimete, hajimeyou",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T09:29:10.448748"
+    },
+    {
+      "english": "Do one thing today, not later",
+      "japanese": "今日ひとつ、先延ばししないで",
+      "transliteration": "Kyou hitotsu, senobashi shinai de",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T09:29:10.448765"
+    },
+    {
+      "english": "Take a breath, reset your plan",
+      "japanese": "深呼吸して、計画を立て直す",
+      "transliteration": "Shinkokyuu shite, keikaku o tate naosu",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T09:29:10.448767"
     }
   ],
-  "last_updated": "2026-12-26T01:56:37.243418"
+  "last_updated": "2026-12-26T09:29:10.448768"
 }
