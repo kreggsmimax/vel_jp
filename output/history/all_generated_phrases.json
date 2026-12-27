@@ -29434,7 +29434,28 @@
       "transliteration": "Tokusei no setto o tameshite mo ii desu ka.",
       "category": "Restaurant",
       "generated_at": "2026-12-27T09:52:11.220597"
+    },
+    {
+      "english": "I can handle this moment, calmly.",
+      "japanese": "今この瞬間を、落ち着いてやれます。",
+      "transliteration": "Ima kono shunkan o, ochitsuite yaremasu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T16:47:45.498980"
+    },
+    {
+      "english": "My words will come out naturally.",
+      "japanese": "言葉は自然に出てきます。",
+      "transliteration": "Kotoba wa shizen ni dete kimasu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T16:47:45.498993"
+    },
+    {
+      "english": "I’m ready, and I’ll improve as I go.",
+      "japanese": "準備はできた、進みながら伸びます。",
+      "transliteration": "Junbi wa dekita, sushinagara nobimasu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T16:47:45.498995"
     }
   ],
-  "last_updated": "2026-12-27T09:52:11.220598"
+  "last_updated": "2026-12-27T16:47:45.498997"
 }
