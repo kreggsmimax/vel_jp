@@ -29392,7 +29392,28 @@
       "transliteration": "Kyou dekiru koto o, yasashiku yarou",
       "category": "Growth",
       "generated_at": "2026-12-26T16:01:29.833901"
+    },
+    {
+      "english": "I’m glad we can talk anytime.",
+      "japanese": "いつでも話せて、うれしいよ。",
+      "transliteration": "Itsudemo hanasete, ureshii yo.",
+      "category": "Friendship",
+      "generated_at": "2026-12-27T01:07:58.777715"
+    },
+    {
+      "english": "You get me, even without words.",
+      "japanese": "言葉なくても、わかってくれるね。",
+      "transliteration": "Kotoba nakutemo, wakatte kureru ne.",
+      "category": "Friendship",
+      "generated_at": "2026-12-27T01:07:58.777733"
+    },
+    {
+      "english": "Let’s take it one day at a time.",
+      "japanese": "一日ずつ、いっしょにやろう。",
+      "transliteration": "Ichinichi zutsu, isshoni yarou.",
+      "category": "Friendship",
+      "generated_at": "2026-12-27T01:07:58.777735"
     }
   ],
-  "last_updated": "2026-12-26T16:01:29.833903"
+  "last_updated": "2026-12-27T01:07:58.777738"
 }
