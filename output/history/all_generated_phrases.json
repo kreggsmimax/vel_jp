@@ -29413,7 +29413,28 @@
       "transliteration": "Ichinichi zutsu, isshoni yarou.",
       "category": "Friendship",
       "generated_at": "2026-12-27T01:07:58.777735"
+    },
+    {
+      "english": "One chicken udon, please.",
+      "japanese": "鶏うどんを一つお願いします。",
+      "transliteration": "Tori udon o hitotsu onegaishimasu.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-27T09:52:11.220579"
+    },
+    {
+      "english": "Do you have miso soup today?",
+      "japanese": "本日、味噌汁はありますか。",
+      "transliteration": "Honjitsu, misoshiru wa arimasu ka.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-27T09:52:11.220595"
+    },
+    {
+      "english": "Could I try the special set?",
+      "japanese": "特製のセットを試してもいいですか。",
+      "transliteration": "Tokusei no setto o tameshite mo ii desu ka.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-27T09:52:11.220597"
     }
   ],
-  "last_updated": "2026-12-27T01:07:58.777738"
+  "last_updated": "2026-12-27T09:52:11.220598"
 }
