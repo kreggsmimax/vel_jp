@@ -29497,7 +29497,28 @@
       "transliteration": "Ani wa ie de benkyou shite imasu.",
       "category": "Family Terms",
       "generated_at": "2026-12-28T10:54:34.018234"
+    },
+    {
+      "english": "I’m practicing my basketball defense.",
+      "japanese": "バスケのディフェンスを練習してる。",
+      "transliteration": "BASUKE no DIHENSU o renshū shiteru.",
+      "category": "Sports",
+      "generated_at": "2026-12-28T20:38:27.807742"
+    },
+    {
+      "english": "The referee blew the whistle, then.",
+      "japanese": "審判が笛を吹いてから、試合が動いた。",
+      "transliteration": "Shinpan ga fue o fuite kara, shiai ga ugokita.",
+      "category": "Sports",
+      "generated_at": "2026-12-28T20:38:27.807758"
+    },
+    {
+      "english": "I twisted my ankle during training.",
+      "japanese": "練習中に足首をひねった。",
+      "transliteration": "Renshū chū ni asikubi o hinetta.",
+      "category": "Sports",
+      "generated_at": "2026-12-28T20:38:27.807773"
     }
   ],
-  "last_updated": "2026-12-28T10:54:34.018236"
+  "last_updated": "2026-12-28T20:38:27.807775"
 }
