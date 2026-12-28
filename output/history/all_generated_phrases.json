@@ -29455,7 +29455,28 @@
       "transliteration": "Junbi wa dekita, sushinagara nobimasu.",
       "category": "Confidence",
       "generated_at": "2026-12-27T16:47:45.498995"
+    },
+    {
+      "english": "I feel grateful, for your help.",
+      "japanese": "助けてくれて、うれしい気持ちです。",
+      "transliteration": "Tasukete kurete, ureshii kimochi desu",
+      "category": "Feelings",
+      "generated_at": "2026-12-28T01:51:17.772703"
+    },
+    {
+      "english": "I’m proud, of what I did.",
+      "japanese": "自分のこと、誇らしく思う。",
+      "transliteration": "Jibun no koto, ho rakashiku omou",
+      "category": "Feelings",
+      "generated_at": "2026-12-28T01:51:17.772717"
+    },
+    {
+      "english": "I feel relieved, things are okay.",
+      "japanese": "大丈夫そうで、ほっとする。",
+      "transliteration": "Daijoubu sou de, hotto suru",
+      "category": "Feelings",
+      "generated_at": "2026-12-28T01:51:17.772718"
     }
   ],
-  "last_updated": "2026-12-27T16:47:45.498997"
+  "last_updated": "2026-12-28T01:51:17.772720"
 }
