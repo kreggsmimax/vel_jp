@@ -29476,7 +29476,28 @@
       "transliteration": "Daijoubu sou de, hotto suru",
       "category": "Feelings",
       "generated_at": "2026-12-28T01:51:17.772718"
+    },
+    {
+      "english": "My dad is making breakfast right now.",
+      "japanese": "父が今朝朝ごはんを作っています。",
+      "transliteration": "Chichi ga imaasa asa gohan o tsukutte imasu.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-28T10:54:34.018215"
+    },
+    {
+      "english": "My mom brought home fresh fruit.",
+      "japanese": "母は新しい果物を持って帰りました。",
+      "transliteration": "Haha wa atarashii kudamono o motte kaerimashita.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-28T10:54:34.018232"
+    },
+    {
+      "english": "My older brother is studying at home.",
+      "japanese": "兄は家で勉強しています。",
+      "transliteration": "Ani wa ie de benkyou shite imasu.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-28T10:54:34.018234"
     }
   ],
-  "last_updated": "2026-12-28T01:51:17.772720"
+  "last_updated": "2026-12-28T10:54:34.018236"
 }
