@@ -29518,7 +29518,28 @@
       "transliteration": "Renshū chū ni asikubi o hinetta.",
       "category": "Sports",
       "generated_at": "2026-12-28T20:38:27.807773"
+    },
+    {
+      "english": "I brought my textbook to class.",
+      "japanese": "教科書を持ってきました。",
+      "transliteration": "Kyoukasho o motte kimasita",
+      "category": "Education",
+      "generated_at": "2026-12-29T04:05:26.507922"
+    },
+    {
+      "english": "Today, I want to learn kanji.",
+      "japanese": "今日は漢字を学びたいです。",
+      "transliteration": "Kyou wa kanji o manabitai desu",
+      "category": "Education",
+      "generated_at": "2026-12-29T04:05:26.507939"
+    },
+    {
+      "english": "The lesson feels a bit fast.",
+      "japanese": "授業が少し速い気がします。",
+      "transliteration": "Jugyou ga sukoshi hayai ki ga shimasu",
+      "category": "Education",
+      "generated_at": "2026-12-29T04:05:26.507940"
     }
   ],
-  "last_updated": "2026-12-28T20:38:27.807775"
+  "last_updated": "2026-12-29T04:05:26.507942"
 }
