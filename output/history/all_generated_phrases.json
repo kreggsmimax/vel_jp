@@ -29539,7 +29539,28 @@
       "transliteration": "Jugyou ga sukoshi hayai ki ga shimasu",
       "category": "Education",
       "generated_at": "2026-12-29T04:05:26.507940"
+    },
+    {
+      "english": "My nose feels blocked, today.",
+      "japanese": "鼻が詰まってるみたい、今日。",
+      "transliteration": "Hana ga tsumatteru mitai, kyou.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-29T10:31:08.356396"
+    },
+    {
+      "english": "I can’t move my wrist.",
+      "japanese": "手首が動かせないんだ。",
+      "transliteration": "Tekubi ga ugokasenai n da.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-29T10:31:08.356413"
+    },
+    {
+      "english": "My throat is scratchy, sorry.",
+      "japanese": "喉がイガイガする、ごめん。",
+      "transliteration": "Nodo ga igaiga suru, gomen.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-29T10:31:08.356415"
     }
   ],
-  "last_updated": "2026-12-29T04:05:26.507942"
+  "last_updated": "2026-12-29T10:31:08.356417"
 }
