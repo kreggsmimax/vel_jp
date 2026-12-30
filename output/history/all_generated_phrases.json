@@ -29623,7 +29623,28 @@
       "transliteration": "Kono ryouri wa Guruten furii desu ka?",
       "category": "Food",
       "generated_at": "2026-12-30T10:22:06.586903"
+    },
+    {
+      "english": "Wake up, drink water, move your body.",
+      "japanese": "起きたら、水を飲んで、体を動かそう。",
+      "transliteration": "Okitara, mizu o nonde, karada o ugokaso.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-30T17:27:44.273838"
+    },
+    {
+      "english": "Clear your mind, start with one task.",
+      "japanese": "頭を整理して、まず一つやろう。",
+      "transliteration": "Atama o seiryu shite, mazu hitotsu yarou.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-30T17:27:44.273849"
+    },
+    {
+      "english": "Say no, protect your time and energy.",
+      "japanese": "断って、時間と元気を守ろう。",
+      "transliteration": "Kott e, jikan to genki o mamorou.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-30T17:27:44.273851"
     }
   ],
-  "last_updated": "2026-12-30T10:22:06.586904"
+  "last_updated": "2026-12-30T17:27:44.273853"
 }
