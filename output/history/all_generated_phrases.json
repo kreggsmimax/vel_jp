@@ -29602,7 +29602,28 @@
       "transliteration": "Umaku iku yo, hitotsu zutsu.",
       "category": "Patience",
       "generated_at": "2026-12-30T02:21:23.463290"
+    },
+    {
+      "english": "What’s the house specialty today?",
+      "japanese": "今日のおすすめメニューは何ですか？",
+      "transliteration": "Kyou no osusume menyuu wa nan desu ka?",
+      "category": "Food",
+      "generated_at": "2026-12-30T10:22:06.586888"
+    },
+    {
+      "english": "I’d like it mild, please.",
+      "japanese": "辛さは控えめでお願いします。",
+      "transliteration": "Karasa wa hikaeme de onegaishimasu.",
+      "category": "Food",
+      "generated_at": "2026-12-30T10:22:06.586902"
+    },
+    {
+      "english": "Is this dish gluten-free?",
+      "japanese": "この料理はグルテンフリーですか？",
+      "transliteration": "Kono ryouri wa Guruten furii desu ka?",
+      "category": "Food",
+      "generated_at": "2026-12-30T10:22:06.586903"
     }
   ],
-  "last_updated": "2026-12-30T02:21:23.463292"
+  "last_updated": "2026-12-30T10:22:06.586904"
 }
