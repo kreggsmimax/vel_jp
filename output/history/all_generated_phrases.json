@@ -29686,7 +29686,28 @@
       "transliteration": "Heya wa akai tomori de attakai.",
       "category": "Colors",
       "generated_at": "2026-12-31T10:15:44.357553"
+    },
+    {
+      "english": "Use mistakes to guide your next try.",
+      "japanese": "まちがいを次のヒントにしよう。",
+      "transliteration": "Machigai o tsugi no hinto ni shiyou",
+      "category": "Motivation",
+      "generated_at": "2026-12-31T17:42:53.130887"
+    },
+    {
+      "english": "Speak a little, then adjust as needed.",
+      "japanese": "少し話して、必要なら直そう。",
+      "transliteration": "Sukoshi hanashite, hitsuyou nara naosou",
+      "category": "Motivation",
+      "generated_at": "2026-12-31T17:42:53.130905"
+    },
+    {
+      "english": "Make time, even if it’s brief.",
+      "japanese": "短くても時間をつくろう。",
+      "transliteration": "Mijikakute mo jikan o tsukuroo",
+      "category": "Motivation",
+      "generated_at": "2026-12-31T17:42:53.130906"
     }
   ],
-  "last_updated": "2026-12-31T10:15:44.357555"
+  "last_updated": "2026-12-31T17:42:53.130908"
 }
