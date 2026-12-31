@@ -29665,7 +29665,28 @@
       "transliteration": "Chīsaku ugokite, jibun o homeyou",
       "category": "Positive Life",
       "generated_at": "2026-12-31T02:03:41.528431"
+    },
+    {
+      "english": "The sky is blue today, isn’t it?",
+      "japanese": "きょうの空は青いですね。",
+      "transliteration": "Kyou no sora wa aoi desu ne.",
+      "category": "Colors",
+      "generated_at": "2026-12-31T10:15:44.357537"
+    },
+    {
+      "english": "This shirt looks white and clean.",
+      "japanese": "このシャツは白くてきれいに見える。",
+      "transliteration": "Kono shatsu wa shirokute kirei ni mieru.",
+      "category": "Colors",
+      "generated_at": "2026-12-31T10:15:44.357552"
+    },
+    {
+      "english": "The room is warm with red lights.",
+      "japanese": "部屋は赤い灯りであったかい。",
+      "transliteration": "Heya wa akai tomori de attakai.",
+      "category": "Colors",
+      "generated_at": "2026-12-31T10:15:44.357553"
     }
   ],
-  "last_updated": "2026-12-31T02:03:41.528433"
+  "last_updated": "2026-12-31T10:15:44.357555"
 }
