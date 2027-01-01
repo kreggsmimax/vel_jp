@@ -29728,7 +29728,28 @@
       "transliteration": "Ki o tsukete, hebi ga michi o watatteru.",
       "category": "Animals",
       "generated_at": "2027-01-01T02:20:41.077972"
+    },
+    {
+      "english": "I breathe in, and soften my chest.",
+      "japanese": "息を吸って、胸の力を抜く。",
+      "transliteration": "Iki o sutte, mune no chikara o nuku",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T10:44:59.250297"
+    },
+    {
+      "english": "I pause, and my mind feels wider.",
+      "japanese": "いったん止まって、心が広がる。",
+      "transliteration": "Ittan tomatte, kokoro ga hirogaru",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T10:44:59.250309"
+    },
+    {
+      "english": "My thoughts are passing, not sticking.",
+      "japanese": "考えは通り過ぎて、残らない。",
+      "transliteration": "Kangae wa toorisugite, nokoranai",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T10:44:59.250311"
     }
   ],
-  "last_updated": "2027-01-01T02:20:41.077974"
+  "last_updated": "2027-01-01T10:44:59.250316"
 }
