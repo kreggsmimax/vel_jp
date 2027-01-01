@@ -29707,7 +29707,28 @@
       "transliteration": "Mijikakute mo jikan o tsukuroo",
       "category": "Motivation",
       "generated_at": "2026-12-31T17:42:53.130906"
+    },
+    {
+      "english": "Wow, a monkey is climbing the tree.",
+      "japanese": "わあ、さるが木にのぼってる。",
+      "transliteration": "Waa, saru ga ki ni nobotteru.",
+      "category": "Animals",
+      "generated_at": "2027-01-01T02:20:41.077952"
+    },
+    {
+      "english": "Hey, the cow is chewing slowly.",
+      "japanese": "ねえ、うしがゆっくり反芻してる。",
+      "transliteration": "Nee, ushi ga yukkuri hansei shiteru.",
+      "category": "Animals",
+      "generated_at": "2027-01-01T02:20:41.077969"
+    },
+    {
+      "english": "Careful, the snake is crossing the road.",
+      "japanese": "気をつけて、へびが道をわたってる。",
+      "transliteration": "Ki o tsukete, hebi ga michi o watatteru.",
+      "category": "Animals",
+      "generated_at": "2027-01-01T02:20:41.077972"
     }
   ],
-  "last_updated": "2026-12-31T17:42:53.130908"
+  "last_updated": "2027-01-01T02:20:41.077974"
 }
