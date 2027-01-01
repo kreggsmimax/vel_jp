@@ -29749,7 +29749,28 @@
       "transliteration": "Kangae wa toorisugite, nokoranai",
       "category": "Inner Peace",
       "generated_at": "2027-01-01T10:44:59.250311"
+    },
+    {
+      "english": "I get dressed, then head out.",
+      "japanese": "服を着て、出かけるよ。",
+      "transliteration": "Fuku o kite, dekakeru yo.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T17:57:02.129708"
+    },
+    {
+      "english": "I buy a coffee, before walking.",
+      "japanese": "歩く前に、コーヒーを買う。",
+      "transliteration": "Aruku mae ni, kōhī o kau.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T17:57:02.129721"
+    },
+    {
+      "english": "On the way, I review notes.",
+      "japanese": "移動中に、メモを見直す。",
+      "transliteration": "Idōchū ni, memo o minaosu.",
+      "category": "Daily Routine",
+      "generated_at": "2027-01-01T17:57:02.129723"
     }
   ],
-  "last_updated": "2027-01-01T10:44:59.250316"
+  "last_updated": "2027-01-01T17:57:02.129725"
 }
