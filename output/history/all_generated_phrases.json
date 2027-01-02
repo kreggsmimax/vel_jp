@@ -29791,7 +29791,28 @@
       "transliteration": "Kumo ga nagareru no ga hayai, ki o tsukete.",
       "category": "Weather",
       "generated_at": "2027-01-02T02:21:29.235096"
+    },
+    {
+      "english": "Keep aiming higher, one choice at once.",
+      "japanese": "もっと上を目指して、一つずつ決めよう。",
+      "transliteration": "Motto ue o mezashite, hitotsu zutsu kimeyou.",
+      "category": "Success",
+      "generated_at": "2027-01-02T09:57:10.294929"
+    },
+    {
+      "english": "Take a breath, then start moving.",
+      "japanese": "一呼吸してから、動き出そう。",
+      "transliteration": "Hitoku kyu shite kara, ugokidashiyou.",
+      "category": "Success",
+      "generated_at": "2027-01-02T09:57:10.294950"
+    },
+    {
+      "english": "Small effort today, big change tomorrow.",
+      "japanese": "今日の小さな努力が、明日を変える。",
+      "transliteration": "Kyou no chiisana doryoku ga, ashita o kaeru.",
+      "category": "Success",
+      "generated_at": "2027-01-02T09:57:10.294952"
     }
   ],
-  "last_updated": "2027-01-02T02:21:29.235099"
+  "last_updated": "2027-01-02T09:57:10.294954"
 }
