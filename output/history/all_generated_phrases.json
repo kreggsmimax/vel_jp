@@ -29770,7 +29770,28 @@
       "transliteration": "Idōchū ni, memo o minaosu.",
       "category": "Daily Routine",
       "generated_at": "2027-01-01T17:57:02.129723"
+    },
+    {
+      "english": "It’s chilly this morning, stay warm.",
+      "japanese": "今朝は寒いよ,あったかくしてね。",
+      "transliteration": "Kesa wa samui yo, attakaku shite ne.",
+      "category": "Weather",
+      "generated_at": "2027-01-02T02:21:29.235082"
+    },
+    {
+      "english": "The wind is picking up, hurry.",
+      "japanese": "風が強くなってきた,急いで。",
+      "transliteration": "Kaze ga tsuyoku natte kita, isoide.",
+      "category": "Weather",
+      "generated_at": "2027-01-02T02:21:29.235094"
+    },
+    {
+      "english": "Clouds are moving fast, watch out.",
+      "japanese": "雲が流れるのが早い,気をつけて。",
+      "transliteration": "Kumo ga nagareru no ga hayai, ki o tsukete.",
+      "category": "Weather",
+      "generated_at": "2027-01-02T02:21:29.235096"
     }
   ],
-  "last_updated": "2027-01-01T17:57:02.129725"
+  "last_updated": "2027-01-02T02:21:29.235099"
 }
